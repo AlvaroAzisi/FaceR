@@ -1,0 +1,4 @@
+gTTS>=2.3.0
+playsound>=1.3.0
+# Optional for Windows: PyObjC is needed by some playsound versions
+# pyobjc>=7.0  # macOS only
